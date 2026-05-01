@@ -1,0 +1,5 @@
+Esta SdA está dirigida al alumnado de 1º ESO y se centra en el estudio de la ecología, la sostenibilidad y la divulgación científica en la concienciación ambiental. A través de esta propuesta, el alumnado conocerá los saberes básicos habituales y, a la par, investigará sobre grandes divulgadores científicos relacionados con la ecología y la sostenibilidad, con el objetivo de conocer su labor.
+
+Como producto final, los estudiantes elaborarán un podcast divulgativo en el que presentarán la biografía y contribuciones a la ciencia de una persona destacada en el ámbito de las ciencias ambientales y la protección del medio ambiente, desarrollando en el proceso habilidades de búsqueda y selección de información, comprensión lectora, expresión oral, trabajo cooperativo y competencia digital, utilizando herramientas tecnológicas para la grabación y edición de audio e imágenes.
+
+Esta SdA fomenta el desarrollo de la conciencia ambiental y el pensamiento crítico, permitiendo al alumnado comprender la importancia de la ciencia en la protección del medio ambiente y el uso responsable de los recursos naturales.
